@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workflow | Pinkframes – 2D Animation Tutorial</title>
+  <meta name="description" content="The 2D animation pipeline, a rough-to-colour slider and an onion-skin flipbook you can draw in.">
+  <meta name="theme-color" content="#ff6fb0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23ff6fb0'/%3E%3Ccircle cx='38' cy='38' r='10' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Pinkframes home">
+        <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff6fb0"/><circle cx="17" cy="17" r="5" fill="#fff" opacity=".65"/><path d="M14 30q10 9 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Pink<b>frames</b></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html" aria-current="page">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Workflow</span></nav>
+        <h1>The Animation Workflow 🎞️</h1>
+        <p class="lead">Studios follow a pipeline so nobody wastes time redrawing finished work. Here's the simple version.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="pipe-h">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🪜 Step by step</span>
+          <h2 id="pipe-h">From idea to final render</h2>
+        </div>
+        <div class="pipeline reveal">
+          <div class="pipe-tabs" role="tablist" aria-label="Pipeline stages" id="pipeTabs"></div>
+          <div class="pipe-panel" id="pipePanel" role="tabpanel" tabindex="0" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="slide-h">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🖼️ Image slider</span>
+          <h2 id="slide-h">From rough to finished</h2>
+          <p>Every drawing goes through the same three passes. Use the arrows (or your keyboard's ← →) to step through.</p>
+        </div>
+        <div class="slider reveal" id="slider" role="region" aria-roledescription="carousel" aria-label="Rough, clean-up and colour stages">
+          <div class="slides">
+            <figure class="slide is-active" aria-label="Slide 1 of 3">
+              <svg viewBox="0 0 300 260" role="img" aria-label="Rough sketch of a cute star character drawn with loose dashed lines">
+                <rect width="300" height="260" fill="#fff"/>
+                <path d="M150 28l30 64 70 8-52 48 14 70-62-35-62 35 14-70-52-48 70-8z" fill="none" stroke="#c9a7c0" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round" transform="rotate(-3 150 140)"/>
+                <path d="M152 32l30 62 68 9" fill="none" stroke="#e5cbe0" stroke-width="2" transform="translate(3 3)"/>
+                <circle cx="130" cy="125" r="4" fill="#c9a7c0"/><circle cx="172" cy="123" r="4" fill="#c9a7c0"/>
+                <path d="M138 145q14 12 30 0" fill="none" stroke="#c9a7c0" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 4"/>
+              </svg>
+              <figcaption><strong>1. Rough:</strong> loose, fast, searching for the pose.</figcaption>
+            </figure>
+            <figure class="slide" aria-label="Slide 2 of 3" hidden>
+              <svg viewBox="0 0 300 260" role="img" aria-label="Clean line art of the star character with solid outline">
+                <rect width="300" height="260" fill="#fff"/>
+                <path d="M150 28l30 64 70 8-52 48 14 70-62-35-62 35 14-70-52-48 70-8z" fill="none" stroke="#4a1635" stroke-width="5" stroke-linejoin="round"/>
+                <circle cx="130" cy="125" r="6" fill="#4a1635"/><circle cx="172" cy="123" r="6" fill="#4a1635"/>
+                <path d="M138 145q14 12 30 0" fill="none" stroke="#4a1635" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+              <figcaption><strong>2. Clean-up:</strong> one confident line, consistent shape.</figcaption>
+            </figure>
+            <figure class="slide" aria-label="Slide 3 of 3" hidden>
+              <svg viewBox="0 0 300 260" role="img" aria-label="Finished star character filled with pink colour and shading">
+                <rect width="300" height="260" fill="#fff"/>
+                <path d="M150 28l30 64 70 8-52 48 14 70-62-35-62 35 14-70-52-48 70-8z" fill="#ff6fb0" stroke="#4a1635" stroke-width="5" stroke-linejoin="round"/>
+                <path d="M150 52l20 42 46 6-34 31 9 46-41-23z" fill="#ff99c5" opacity=".55"/>
+                <circle cx="130" cy="125" r="6" fill="#4a1635"/><circle cx="172" cy="123" r="6" fill="#4a1635"/>
+                <circle cx="120" cy="140" r="8" fill="#ffd3e8"/><circle cx="182" cy="138" r="8" fill="#ffd3e8"/>
+                <path d="M138 145q14 12 30 0" fill="none" stroke="#4a1635" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="108" cy="82" r="6" fill="#fff" opacity=".8"/>
+              </svg>
+              <figcaption><strong>3. Colour:</strong> flat colour, then a touch of shading.</figcaption>
+            </figure>
+          </div>
+          <button class="slider-btn prev" type="button" aria-label="Previous slide">‹</button>
+          <button class="slider-btn next" type="button" aria-label="Next slide">›</button>
+          <div class="dots" role="group" aria-label="Choose slide"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="flipbook" aria-labelledby="flip-h">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">✏️ Draw it yourself</span>
+          <h2 id="flip-h">Flipbook studio</h2>
+          <p>Draw on a frame, add the next frame, and nudge your drawing a little. Turn on <strong>onion skin</strong> to see the previous frame as a faded ghost, then hit play.</p>
+        </div>
+        <div class="studio reveal">
+          <div class="studio-canvas">
+            <canvas id="flipCanvas" width="640" height="440" aria-label="Drawing canvas for the current frame. Draw with mouse, finger or pen."></canvas>
+            <div class="frame-strip" id="frameStrip" role="group" aria-label="Frames"></div>
+          </div>
+          <div class="studio-panel">
+            <p class="frame-label" id="frameLabel" aria-live="polite">Frame 1 / 1</p>
+            <div class="tool-row" role="group" aria-label="Tool">
+              <button type="button" class="tool is-active" data-tool="pen" aria-pressed="true">✏️ Pen</button>
+              <button type="button" class="tool" data-tool="eraser" aria-pressed="false">🧽 Eraser</button>
+            </div>
+            <div class="swatches" role="group" aria-label="Colour">
+              <button class="swatch is-active" style="--c:#4a1635" data-color="#4a1635" aria-label="Plum" aria-pressed="true"></button>
+              <button class="swatch" style="--c:#ff3d9a" data-color="#ff3d9a" aria-label="Hot pink" aria-pressed="false"></button>
+              <button class="swatch" style="--c:#ff99c5" data-color="#ff99c5" aria-label="Light pink" aria-pressed="false"></button>
+              <button class="swatch" style="--c:#b57bff" data-color="#b57bff" aria-label="Lilac" aria-pressed="false"></button>
+              <button class="swatch" style="--c:#2ec4b6" data-color="#2ec4b6" aria-label="Mint" aria-pressed="false"></button>
+              <button class="swatch" style="--c:#ffb703" data-color="#ffb703" aria-label="Sunshine" aria-pressed="false"></button>
+            </div>
+            <label>Brush size <output id="outBrush">6</output>
+              <input type="range" id="brush" min="2" max="30" value="6"></label>
+            <label class="check"><input type="checkbox" id="onion" checked> Onion skin</label>
+            <label>Speed <output id="outFps">6 fps</output>
+              <input type="range" id="fps" min="1" max="24" value="6"></label>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="playBtn">▶ Play</button>
+              <button type="button" class="btn btn-ghost" id="addFrame">＋ Frame</button>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-ghost small" id="prevFrame" aria-label="Previous frame">◀ Prev</button>
+              <button type="button" class="btn btn-ghost small" id="nextFrame" aria-label="Next frame">Next ▶</button>
+              <button type="button" class="btn btn-ghost small" id="dupFrame">Duplicate</button>
+              <button type="button" class="btn btn-ghost small" id="clearFrame">Clear</button>
+              <button type="button" class="btn btn-ghost small" id="delFrame">Delete</button>
+            </div>
+            <button type="button" class="btn btn-ghost small" id="savePng">⬇ Save this frame as PNG</button>
+            <p class="tip">💡 Starter idea: draw a ball on the left of frame 1, then move it a bit right on each new frame.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="section section-soft" aria-labelledby="vid-workflow">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🎬 Watch &amp; learn</span>
+          <h2 id="vid-workflow">How a 2D animation is made, start to finish</h2>
+          <p>Watch the pipeline come together in a real production.</p>
+        </div>
+        <div class="video-wrap reveal" data-video="workflow" data-query="2d+animation+process+explained+beginners">
+          <div class="video-fallback">
+            <div class="play-badge" aria-hidden="true">▶</div>
+            <p><strong>How a 2D animation is made, start to finish</strong></p>
+            <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=2d+animation+process+explained+beginners">Find this video on YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner reveal">
+        <h2>Think you've got it?</h2>
+        <a class="btn btn-light" href="quiz.html">Take the quiz 💡</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Pink<b>frames</b> 💖</p>
+        <p>An interactive 2D animation tutorial made for IM22103 Multimedia Web Programming.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html" aria-current="page">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+      <p class="footer-credit">Group Project · Group members: Member 1, Member 2, Member 3, Member 4</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/workflow.js" defer></script>
+  <script src="js/flipbook.js" defer></script>
+</body>
+</html>

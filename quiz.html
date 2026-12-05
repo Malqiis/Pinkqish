@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz | Pinkframes – 2D Animation Tutorial</title>
+  <meta name="description" content="Test what you learned about 2D animation with an 8-question quiz.">
+  <meta name="theme-color" content="#ff6fb0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23ff6fb0'/%3E%3Ccircle cx='38' cy='38' r='10' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Pinkframes home">
+        <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff6fb0"/><circle cx="17" cy="17" r="5" fill="#fff" opacity=".65"/><path d="M14 30q10 9 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Pink<b>frames</b></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Quiz</span></nav>
+        <h1>Animation Quiz 💡</h1>
+        <p class="lead">Eight questions. Instant feedback after every answer. No pressure, you can retry as many times as you like.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quiz-h">
+      <div class="container narrow">
+        <h2 id="quiz-h" class="sr-only">Quiz</h2>
+        <div class="quiz" id="quiz">
+          <div class="quiz-top">
+            <span id="qCount" aria-live="polite">Question 1 of 8</span>
+            <span id="qScore">Score: 0</span>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="qProgress"><span></span></div>
+          <div id="qBody"></div>
+          <div class="quiz-feedback" id="qFeedback" aria-live="polite"></div>
+          <button type="button" class="btn btn-primary" id="qNext" hidden>Next question →</button>
+        </div>
+        <div class="quiz-result" id="qResult" hidden></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Pink<b>frames</b> 💖</p>
+        <p>An interactive 2D animation tutorial made for IM22103 Multimedia Web Programming.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        </ul>
+      </nav>
+      <p class="footer-credit">Group Project · Group members: Member 1, Member 2, Member 3, Member 4</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</body>
+</html>

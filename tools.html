@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tools & Software | Pinkframes – 2D Animation Tutorial</title>
+  <meta name="description" content="Free and paid 2D animation software for beginners, with a filter and a tool picker.">
+  <meta name="theme-color" content="#ff6fb0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23ff6fb0'/%3E%3Ccircle cx='38' cy='38' r='10' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Pinkframes home">
+        <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff6fb0"/><circle cx="17" cy="17" r="5" fill="#fff" opacity=".65"/><path d="M14 30q10 9 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Pink<b>frames</b></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html" aria-current="page">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Tools</span></nav>
+        <h1>Tools &amp; Software 🖌️</h1>
+        <p class="lead">You don't need an expensive setup. A free program and a mouse are enough to finish your first animation.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sw-h">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🔎 Find your match</span>
+          <h2 id="sw-h">Animation software</h2>
+        </div>
+        <div class="filters reveal" role="group" aria-label="Filter software">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="free" aria-pressed="false">Free</button>
+          <button class="chip" data-filter="paid" aria-pressed="false">Paid</button>
+          <button class="chip" data-filter="beginner" aria-pressed="false">Beginner-friendly</button>
+        </div>
+        <p class="result-count" id="toolCount" aria-live="polite"></p>
+        <div class="card-grid" id="toolGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="hw-h">
+      <div class="container two-col">
+        <div class="reveal">
+          <span class="eyebrow">🧰 Hardware</span>
+          <h2 id="hw-h">What you actually need</h2>
+          <ul class="check-list">
+            <li><strong>Computer or tablet:</strong> anything made in the last 6 to 8 years can run Krita or Pencil2D.</li>
+            <li><strong>Drawing tablet (optional):</strong> a pen tablet makes lines feel natural. A mouse works to start.</li>
+            <li><strong>Headphones:</strong> sound is half of animation, so test your timing against audio.</li>
+            <li><strong>Paper &amp; pencil:</strong> still the fastest way to sketch an idea.</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="mini-quiz" id="pickerBox">
+            <h3>🎯 Which tool should I start with?</h3>
+            <p id="pickerQ">What's your budget?</p>
+            <div class="btn-row" id="pickerOpts"></div>
+            <p class="picker-result" id="pickerResult" aria-live="polite"></p>
+            <button type="button" class="btn btn-ghost small" id="pickerReset" hidden>Start over</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="section section-soft" aria-labelledby="vid-tools">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🎬 Watch &amp; learn</span>
+          <h2 id="vid-tools">Beginner's guide to 2D animation software</h2>
+          <p>See the main programs side by side before you decide.</p>
+        </div>
+        <div class="video-wrap reveal" data-video="tools" data-query="best+2d+animation+software+for+beginners">
+          <div class="video-fallback">
+            <div class="play-badge" aria-hidden="true">▶</div>
+            <p><strong>Beginner's guide to 2D animation software</strong></p>
+            <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=best+2d+animation+software+for+beginners">Find this video on YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner reveal">
+        <h2>Got a tool? Learn the workflow.</h2>
+        <a class="btn btn-light" href="workflow.html">The Workflow →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Pink<b>frames</b> 💖</p>
+        <p>An interactive 2D animation tutorial made for IM22103 Multimedia Web Programming.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html" aria-current="page">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+      <p class="footer-credit">Group Project · Group members: Member 1, Member 2, Member 3, Member 4</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/tools.js" defer></script>
+</body>
+</html>

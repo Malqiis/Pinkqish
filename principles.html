@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>12 Principles | Pinkframes – 2D Animation Tutorial</title>
+  <meta name="description" content="Explore the 12 principles of animation with an interactive infographic and bouncing ball lab.">
+  <meta name="theme-color" content="#ff6fb0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23ff6fb0'/%3E%3Ccircle cx='38' cy='38' r='10' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Pinkframes home">
+        <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff6fb0"/><circle cx="17" cy="17" r="5" fill="#fff" opacity=".65"/><path d="M14 30q10 9 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Pink<b>frames</b></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html" aria-current="page">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span>Principles</span></nav>
+        <h1>The 12 Principles of Animation 🏀</h1>
+        <p class="lead">Created by Disney animators Ollie Johnston and Frank Thomas, these twelve ideas are still the foundation of believable motion. Tap any card to learn it.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="inf-h">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">👆 Interactive infographic</span>
+          <h2 id="inf-h">Tap a principle</h2>
+        </div>
+        <div class="principles-layout">
+          <div class="principle-grid" id="principleGrid" role="tablist" aria-label="The 12 principles" aria-orientation="vertical"></div>
+          <article class="principle-detail" id="principleDetail" aria-live="polite" tabindex="-1"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="ball-h">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🎛️ Hands-on</span>
+          <h2 id="ball-h">Bouncing ball lab</h2>
+          <p>The bouncing ball is the first exercise every animator does. Play with the controls and watch <strong>squash &amp; stretch</strong>, <strong>timing</strong> and <strong>slow in &amp; slow out</strong> change the feel.</p>
+        </div>
+        <div class="lab reveal">
+          <canvas id="ballCanvas" width="640" height="400" role="img" aria-label="Animated pink ball bouncing. Use the controls beside it to change squash, speed and easing."></canvas>
+          <form class="controls" onsubmit="return false" aria-label="Bouncing ball controls">
+            <label>Squash &amp; stretch <output id="outSquash">60%</output>
+              <input type="range" id="squash" min="0" max="100" value="60"></label>
+            <label>Speed <output id="outSpeed">1.0×</output>
+              <input type="range" id="speed" min="4" max="20" value="10"></label>
+            <label>Bounce height <output id="outHeight">70%</output>
+              <input type="range" id="height" min="30" max="100" value="70"></label>
+            <fieldset>
+              <legend>Motion style</legend>
+              <label class="radio"><input type="radio" name="ease" value="ease" checked> Slow in &amp; out (natural)</label>
+              <label class="radio"><input type="radio" name="ease" value="linear"> Linear (robotic)</label>
+            </fieldset>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="ballPlay" aria-pressed="true">⏸ Pause</button>
+              <button type="button" class="btn btn-ghost" id="ballReset">Reset</button>
+            </div>
+          </form>
+        </div>
+        <p class="tip reveal">💡 <strong>Try this:</strong> set squash to 0% and motion to Linear. Feels like a billiard ball in space, right? Now turn the squash up. Instantly alive.</p>
+      </div>
+    </section>
+    
+    <section class="section section-soft" aria-labelledby="vid-principles">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🎬 Watch &amp; learn</span>
+          <h2 id="vid-principles">The 12 Principles of Animation, explained</h2>
+          <p>A short visual walkthrough of every principle with real examples.</p>
+        </div>
+        <div class="video-wrap reveal" data-video="principles" data-query="12+principles+of+animation+explained">
+          <div class="video-fallback">
+            <div class="play-badge" aria-hidden="true">▶</div>
+            <p><strong>The 12 Principles of Animation, explained</strong></p>
+            <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=12+principles+of+animation+explained">Find this video on YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner reveal">
+        <h2>Next up: pick your tools</h2>
+        <a class="btn btn-light" href="tools.html">Tools &amp; Software →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Pink<b>frames</b> 💖</p>
+        <p>An interactive 2D animation tutorial made for IM22103 Multimedia Web Programming.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="principles.html" aria-current="page">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+      <p class="footer-credit">Group Project · Group members: Member 1, Member 2, Member 3, Member 4</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/principles.js" defer></script>
+</body>
+</html>

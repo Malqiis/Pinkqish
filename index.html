@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Pinkframes – 2D Animation Tutorial</title>
+  <meta name="description" content="Learn 2D animation with Pinkframes: principles, tools, workflow and an interactive flipbook.">
+  <meta name="theme-color" content="#ff6fb0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23ff6fb0'/%3E%3Ccircle cx='38' cy='38' r='10' fill='%23fff' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Pinkframes home">
+        <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ff6fb0"/><circle cx="17" cy="17" r="5" fill="#fff" opacity=".65"/><path d="M14 30q10 9 20 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Pink<b>frames</b></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">✨ Free beginner tutorial</span>
+          <h1>Make your drawings <span class="hl">move</span>.</h1>
+          <p class="lead">Welcome to <strong>Pinkframes</strong>, a cute, hands-on guide to 2D animation. Learn the 12 principles, meet the best tools, follow a real studio workflow, then draw your very own flipbook right in the browser.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="principles.html">Start learning →</a>
+            <a class="btn btn-ghost" href="workflow.html#flipbook">Try the flipbook 🎨</a>
+          </div>
+          <ul class="chips" aria-label="What you will get">
+            <li>5 lessons</li><li>3 interactive tools</li><li>Quiz with feedback</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 400" class="hero-svg" role="img" focusable="false">
+            <defs>
+              <radialGradient id="ballg" cx="35%" cy="30%" r="75%">
+                <stop offset="0" stop-color="#ffd3e8"/><stop offset=".45" stop-color="#ff6fb0"/><stop offset="1" stop-color="#d42a82"/>
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="180" fill="#ffe0ee"/>
+            <circle cx="200" cy="200" r="132" fill="#ffc2dd" opacity=".6"/>
+            <path class="orbit" d="M60 300 Q200 40 340 300" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round"/>
+            <ellipse class="ball-shadow" cx="200" cy="322" rx="62" ry="10" fill="#4a1635" opacity=".18"/>
+            <g class="ball-wrap"><g class="ball">
+              <circle cx="200" cy="0" r="52" fill="url(#ballg)"/>
+              <circle cx="182" cy="-18" r="10" fill="#fff" opacity=".7"/>
+              <circle cx="182" cy="-4" r="5" fill="#4a1635"/><circle cx="218" cy="-4" r="5" fill="#4a1635"/>
+              <path d="M188 14q12 11 24 0" fill="none" stroke="#4a1635" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="172" cy="10" rx="8" ry="5" fill="#ff99c5"/><ellipse cx="228" cy="10" rx="8" ry="5" fill="#ff99c5"/>
+            </g></g>
+            <g class="twinkle" fill="#fff"><path d="M70 90l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/><path d="M330 110l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path d="M320 300l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="what-is">
+      <div class="container two-col">
+        <div class="reveal">
+          <span class="eyebrow">🌸 The basics</span>
+          <h2 id="what-is">What is 2D animation?</h2>
+          <p>2D animation is the art of creating the illusion of movement using flat, two-dimensional drawings. Each drawing is a <strong>frame</strong>. Play them quickly one after another and your brain sees motion. Classic cartoons, anime, explainer videos, game sprites and social media stickers are all 2D animation.</p>
+          <p>Most animation plays at <strong>24 frames per second (fps)</strong>, but many artists draw on <em>twos</em>, meaning one new drawing every two frames (12 drawings per second). It still looks smooth, and it saves a lot of work.</p>
+        </div>
+        <div class="stat-grid reveal" role="list">
+          <div class="stat" role="listitem"><span class="stat-num" data-count="24">24</span><span>frames per second in film</span></div>
+          <div class="stat" role="listitem"><span class="stat-num" data-count="12">12</span><span>principles of animation</span></div>
+          <div class="stat" role="listitem"><span class="stat-num" data-count="1000">1000</span><span>drawings in a short film, give or take</span></div>
+          <div class="stat" role="listitem"><span class="stat-num" data-count="1">1</span><span>flipbook is all you need to start</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">🗺️ Your learning path</span>
+          <h2 id="journey">Pick a lesson</h2>
+          <p>Go in order or jump to whatever you're curious about.</p>
+        </div>
+        <div class="card-grid">
+          <a class="card lesson reveal" href="principles.html">
+            <span class="card-icon" aria-hidden="true">🏀</span>
+            <h3>12 Principles</h3>
+            <p>Clickable infographic + a bouncing ball you can squash and stretch.</p>
+            <span class="card-link">Open lesson →</span>
+          </a>
+          <a class="card lesson reveal" href="tools.html">
+            <span class="card-icon" aria-hidden="true">🖌️</span>
+            <h3>Tools &amp; Software</h3>
+            <p>Free and paid programs, filtered so you can find your first one fast.</p>
+            <span class="card-link">Open lesson →</span>
+          </a>
+          <a class="card lesson reveal" href="workflow.html">
+            <span class="card-icon" aria-hidden="true">🎞️</span>
+            <h3>The Workflow</h3>
+            <p>From idea to final render, plus a draw-your-own onion-skin flipbook.</p>
+            <span class="card-link">Open lesson →</span>
+          </a>
+          <a class="card lesson reveal" href="quiz.html">
+            <span class="card-icon" aria-hidden="true">💡</span>
+            <h3>Test Yourself</h3>
+            <p>Eight quick questions with instant feedback. Can you get a perfect score?</p>
+            <span class="card-link">Take the quiz →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">💗 Why animate?</span>
+          <h2 id="why">Where 2D animation shows up</h2>
+        </div>
+        <div class="infographic reveal">
+          <div class="info-item"><span aria-hidden="true">📺</span><h3>Film &amp; TV</h3><p>Hand-drawn features and animated series.</p></div>
+          <div class="info-item"><span aria-hidden="true">🎮</span><h3>Games</h3><p>Sprites, UI motion and cutscenes.</p></div>
+          <div class="info-item"><span aria-hidden="true">📱</span><h3>Social media</h3><p>Stickers, loops and short explainers.</p></div>
+          <div class="info-item"><span aria-hidden="true">🎓</span><h3>Education</h3><p>Whiteboard and motion-graphic lessons.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner reveal">
+        <h2>Ready to make something move?</h2>
+        <p>Open the flipbook, draw a ball on frame 1, then move it a little on frame 2. That's animation!</p>
+        <a class="btn btn-light" href="workflow.html#flipbook">Open the flipbook 🎨</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Pink<b>frames</b> 💖</p>
+        <p>An interactive 2D animation tutorial made for IM22103 Multimedia Web Programming.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="principles.html">Principles</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+      <p class="footer-credit">Group Project · Group members: Member 1, Member 2, Member 3, Member 4</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>
